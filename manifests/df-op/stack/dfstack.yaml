@@ -13,7 +13,7 @@ spec:
       tag: "7dd775b"
   sim:
     image:
-      tag: "b87d079"
+      tag: "2fc1d0e"
   fix:
     image:
       tag: "c612df9"
