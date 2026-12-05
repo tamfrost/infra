@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ""  # Required: must be set via --set image.repository=...
   pullPolicy: Always
-  tag: "89af824"
+  tag: "f0095e9"
 
 github:
   pullSecret:

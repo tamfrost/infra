@@ -13,7 +13,7 @@ spec:
       tag: "3921b3b"
   sim:
     image:
-      tag: "89af824"
+      tag: "f0095e9"
   fix:
     image:
       tag: "c612df9"
