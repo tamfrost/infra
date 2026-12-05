@@ -10,7 +10,7 @@ metadata:
 spec:
   lob:
     image:
-      tag: "7dd775b"
+      tag: "3921b3b"
   sim:
     image:
       tag: "89af824"
